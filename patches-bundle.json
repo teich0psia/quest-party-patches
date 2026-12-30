@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-30T11:50:55",
+  "description": "## 1.0.0 (2026-12-30)\n\n### ✨ New Features\n\n* Add Teleparty watch parties to Disney+ for Meta Quest ([bec235e](https://github.com/teich0psia/quest-party-patches/commit/bec235e1064a1e11604ddb3393e3eed387f38731))",
+  "download_url": "https://github.com/teich0psia/quest-party-patches/releases/download/v1.0.0/patches-1.0.0.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "1.0.0"
 }
